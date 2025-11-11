@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="797.0" prefWidth="743.0" style="-fx-background-color: #f8f9fa;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.preparcial3.Controller.VentasController">
+
+    <children>
+        <Label layoutX="43.0" layoutY="55.0" style="-fx-font-weight: bold;" text="Fecha" />
+        <Label layoutX="45.0" layoutY="103.0" style="-fx-font-weight: bold;" text="Cliente" />
+        <Label layoutX="45.0" layoutY="147.0" style="-fx-font-weight: bold;" text="Producto" />
+        <Label layoutX="45.0" layoutY="191.0" style="-fx-font-weight: bold;" text="Cantidad" />
+
+        <TextField fx:id="txtFecha" layoutX="116.0" layoutY="51.0" style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;" />
+        <ComboBox fx:id="cBCliente" layoutX="115.0" layoutY="99.0" prefWidth="150.0" promptText="Ingrese el cliente" style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;" />
+        <ComboBox fx:id="cBProducto" layoutX="115.0" layoutY="143.0" prefWidth="150.0" promptText="Ingrese el producto" style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;" />
+        <TextField fx:id="txtCantidad" layoutX="116.0" layoutY="187.0" promptText="Ingrese la cantidad:" style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;" />
+
+        <Button fx:id="btnGuardar" layoutX="448.0" layoutY="51.0" onAction="#guardar" style="-fx-background-color: #0d6efd; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Guardar" />
+
+        <TableView fx:id="tableVenta" layoutX="6.0" layoutY="269.0" prefHeight="426.0" prefWidth="732.0" style="-fx-background-color: white; -fx-border-radius: 8; -fx-border-color: #dee2e6;">
+            <columns>
+                <TableColumn fx:id="colFecha" text="Fecha" />
+                <TableColumn fx:id="colCliente" text="Cliente" />
+                <TableColumn fx:id="colProducto" text="Producto" />
+                <TableColumn fx:id="colCantidad" text="Cantidad" />
+                <TableColumn fx:id="colPrecio" text="Precio" />
+                <TableColumn fx:id="colSubtotal" text="Subtotal" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

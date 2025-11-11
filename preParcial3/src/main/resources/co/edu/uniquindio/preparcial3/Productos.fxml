@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="797.0" prefWidth="743.0" xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.edu.uniquindio.preparcial3.Controller.ProductosController"
+            style="-fx-background-color: #f8f9fa;">
+
+    <children>
+        <Label layoutX="40.0" layoutY="46.0" text="Descripción" style="-fx-font-weight: bold;"/>
+        <Label layoutX="50.0" layoutY="121.0" text="Id" style="-fx-font-weight: bold;"/>
+        <Label layoutX="39.0" layoutY="203.0" text="Precio" style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="txtDescripcion" layoutX="114.0" layoutY="42.0" promptText="Ingrese la descripción:"
+                   style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;"/>
+        <TextField fx:id="txtId" layoutX="114.0" layoutY="117.0" promptText="Ingrese el Id:"
+                   style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;"/>
+        <TextField fx:id="txtPrecio" layoutX="114.0" layoutY="199.0" promptText="Ingrese el precio:"
+                   style="-fx-background-radius: 6; -fx-border-color: #ced4da; -fx-border-radius: 6;"/>
+
+        <Button fx:id="btnGuardar" layoutX="371.0" layoutY="42.0" text="Guardar"
+                style="-fx-background-color: #0d6efd; -fx-text-fill: white; -fx-background-radius: 8;" onAction="#guardar"/>
+        <Button fx:id="btnActualizar" layoutX="472.0" layoutY="42.0" text="Actualizar"
+                style="-fx-background-color: #198754; -fx-text-fill: white; -fx-background-radius: 8;" onAction="#actualizar"/>
+        <Button fx:id="btnEliminar" layoutX="586.0" layoutY="42.0" text="Eliminar"
+                style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-background-radius: 8;" onAction="#eliminar"/>
+
+        <TableView fx:id="tableProductos" layoutX="37.0" layoutY="327.0" prefHeight="424.0" prefWidth="670.0"
+                   style="-fx-background-color: white; -fx-border-radius: 8; -fx-border-color: #dee2e6;">
+            <columns>
+                <TableColumn fx:id="colDescripcion" text="Descripción" />
+                <TableColumn fx:id="colId" text="Id" />
+                <TableColumn fx:id="colPrecio" text="Precio" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
